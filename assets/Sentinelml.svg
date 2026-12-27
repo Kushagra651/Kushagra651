@@ -1,58 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
 <defs>
-<linearGradient id="nd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1445"/><stop offset="1" stop-color="#100b2b"/></linearGradient>
-<linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07030f"/><stop offset="1" stop-color="#120a2e"/></linearGradient>
-<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#24c6dc"/></marker>
-<pattern id="gr" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7b2ff7" stroke-opacity="0.08"/></pattern>
+<linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.5" stop-color="#f5f3ff"/><stop offset="1" stop-color="#f0f9ff"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6366f1" stroke-opacity="0.06"/></pattern>
+<marker id="ahP" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#7c3aed"/></marker>
+<marker id="ahC" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+<marker id="ahR" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#e11d48"/></marker>
 </defs>
 <style>
-.t{font:700 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#fff} .s{font:12px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#a9b0d6}
-.l{font:600 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#24c6dc} .g{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#c4a3ff;letter-spacing:3px}
-.c{font:600 12.5px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#dfe6ff} .h{font:700 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#24c6dc;letter-spacing:3px}
+.t{font:700 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#0f172a}
+.s{font:11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#475569}
+.h{font:700 11.5px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#6d28d9;letter-spacing:2.5px}
+.m{font:600 12px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#0369a1}
 </style>
-<rect width="1000" height="360" rx="18" fill="url(#bgd)" stroke="#2c2370"/>
-<rect width="1000" height="360" rx="18" fill="url(#gr)"/>
-<text x="28" y="36" class="h">SENTINELML · CLOSED-LOOP MONITORING</text>
-<rect x="28" y="46" width="60" height="2" rx="1" fill="#24c6dc"/>
-<rect x="30" y="100" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="44" y="100" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="120.0" y="138.5" text-anchor="middle" class="t">FastAPI</text>
-<text x="120.0" y="158.5" text-anchor="middle" class="s">hot-reload serving</text>
-<rect x="280" y="100" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="294" y="100" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="370.0" y="138.5" text-anchor="middle" class="t">PostgreSQL</text>
-<text x="370.0" y="158.5" text-anchor="middle" class="s">prediction log</text>
-<rect x="530" y="100" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="544" y="100" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="620.0" y="130.0" text-anchor="middle" class="t">Airflow DAG</text>
-<text x="620.0" y="150.0" text-anchor="middle" class="s">drift check · every 6h</text>
-<text x="620.0" y="167.0" text-anchor="middle" class="s">KS · χ² · PSI + Bonferroni</text>
-<polygon points="870,100.0 960.0,142 870,184.0 780.0,142" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<text x="870" y="147" text-anchor="middle" class="t">Drift?</text>
-<rect x="780" y="250" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="794" y="250" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="870.0" y="288.5" text-anchor="middle" class="t">Gated retrain</text>
-<text x="870.0" y="308.5" text-anchor="middle" class="s">12h cooldown</text>
-<rect x="530" y="250" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="544" y="250" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="620.0" y="288.5" text-anchor="middle" class="t">Train · evaluate</text>
-<text x="620.0" y="308.5" text-anchor="middle" class="s">register candidate</text>
-<rect x="280" y="250" width="180" height="84" rx="12" fill="url(#nd)" stroke="#24c6dc" stroke-width="1.5"/>
-<rect x="294" y="250" width="152" height="2.5" rx="1.2" fill="#24c6dc"/>
-<text x="370.0" y="288.5" text-anchor="middle" class="t">MLflow registry</text>
-<text x="370.0" y="308.5" text-anchor="middle" class="s">promotion gate</text>
-<path d="M210 142 H280" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="245" y="132" text-anchor="middle" class="l">log</text>
-<path d="M460 142 H530" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="495" y="132" text-anchor="middle" class="l">query</text>
-<path d="M710 142 H780" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="745" y="132" text-anchor="middle" class="l">test</text>
-<path d="M870 100 V70 H620 V100" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="745" y="62" text-anchor="middle" class="l">no drift · wait</text>
-<path d="M870 184 V250" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="880" y="222" text-anchor="start" class="l">drift</text>
-<path d="M780 292 H710" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<path d="M530 292 H460" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<path d="M280 292 H120 V184" fill="none" stroke="#24c6dc" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ah)"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.1s" repeatCount="indefinite"/></path>
-<text x="200" y="282" text-anchor="middle" class="l">promote + hot-reload</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNTdiNzE4Mi0zZjhlLTRhMGMtYWJlMC1jYzI2MTlkZWIzN2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNnhAHo/IVgZOOFVUgkMT24AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0Y2YxNWZlYS1lOGQ3LTQ3NDMtOTQ5Yy1hOGI5MTllYWY4NWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoGlG87Io5OU+xlD4/d8/8wwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg/X5Ki8yKZeuN0dW/M4J5+KxUDTL8hUKVqryixP7Rb5mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLuf/GEUeoPvcv113I7ZABYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJKGkZA5Gen4uXO6UCbImzNrbkwTU/KvwRH9Kkf/4ptKZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRfgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI1N2I3MTgyLTNmOGUtNGEwYy1hYmUwLWNjMjYxOWRlYjM3Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA5MGE0MjkzLTlmZWItNGEwMy1iNGE0LThiYjJhMGM4NWJkMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD9fkqLzIpl643R1b8zgnn4rFQNMvyFQpWqvKLE/tFvmaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQlJ57kLFf/HroI1czZlp102eG9GQ3fnKh9GmqsBcsRyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggnW0qqMmw49iORpUZrVR4itydI4v7hLfibO7KJGPw5jx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQO5MWIJsYWKrarvTd3HDNr1FBhw8BwRlerV8r2oLfv2M+ewn+syn+t8Hq/WjLqQ/y/ci+H0bZJY6EHiJ1L2LQC0=</c2pa:manifest></metadata></svg>
+<rect width="1000" height="320" rx="18" fill="url(#bgL)" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect width="1000" height="320" rx="18" fill="url(#gr)"/>
+<text x="28" y="34" class="h">SENTINELML · DELAYED-LABEL CALIBRATION &amp; CANARY ROLLBACK</text>
+<rect x="28" y="42" width="70" height="2.5" rx="1.2" fill="#7c3aed"/>
+<rect x="28" y="110" width="155" height="76" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="42" y="110" width="127" height="3" rx="1.5" fill="#0284c7"/>
+<text x="105.5" y="143" text-anchor="middle" class="t">FastAPI Serving</text>
+<text x="105.5" y="161" text-anchor="middle" class="s">~50 req/s · 298ms p95</text>
+<rect x="225" y="72" width="175" height="68" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="239" y="72" width="147" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="312.5" y="101" text-anchor="middle" class="t">Postgres + Feedback</text>
+<text x="312.5" y="119" text-anchor="middle" class="s">1,000-row label delay</text>
+<rect x="225" y="172" width="175" height="68" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="239" y="172" width="147" height="3" rx="1.5" fill="#0284c7"/>
+<text x="312.5" y="201" text-anchor="middle" class="t">Prometheus/Grafana</text>
+<text x="312.5" y="219" text-anchor="middle" class="s">ECE &amp; latency metrics</text>
+<rect x="445" y="72" width="185" height="68" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="459" y="72" width="157" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="537.5" y="101" text-anchor="middle" class="t">Bonferroni + PSI</text>
+<text x="537.5" y="119" text-anchor="middle" class="s">False alarms 44%→6.5%</text>
+<rect x="445" y="172" width="185" height="68" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="459" y="172" width="157" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="537.5" y="201" text-anchor="middle" class="t">Cooldown Gate</text>
+<text x="537.5" y="219" text-anchor="middle" class="s">12h guard · 3 DAGs</text>
+<rect x="675" y="110" width="150" height="76" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="689" y="110" width="122" height="3" rx="1.5" fill="#0284c7"/>
+<text x="750" y="143" text-anchor="middle" class="t">MLflow Retrain</text>
+<text x="750" y="161" text-anchor="middle" class="s">29 adaptive runs</text>
+<rect x="860" y="110" width="115" height="76" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.4"/>
+<rect x="874" y="110" width="87" height="3" rx="1.5" fill="#e11d48"/>
+<text x="917.5" y="143" text-anchor="middle" class="t">Canary Gate</text>
+<text x="917.5" y="161" text-anchor="middle" class="s">1 SLO rollback</text>
+<line x1="183" y1="134" x2="223" y2="106" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#ahP)"/>
+<line x1="183" y1="162" x2="223" y2="206" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ahC)"/>
+<line x1="400" y1="106" x2="443" y2="106" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#ahP)"/>
+<line x1="537" y1="140" x2="537" y2="170" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#ahP)"/>
+<line x1="630" y1="206" x2="673" y2="155" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ahC)"/>
+<line x1="825" y1="148" x2="858" y2="148" stroke="#e11d48" stroke-width="1.6" marker-end="url(#ahR)"/>
+<circle r="3" fill="#0284c7"><animate attributeName="cx" values="400;443" dur="2.1s" repeatCount="indefinite"/><animate attributeName="cy" values="106;106" dur="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.1s" repeatCount="indefinite"/></circle>
+<rect x="28" y="274" width="665" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="42" y="292" class="m">Elec2 Stream (15.5k rows): Acc 63.0%→74.5% · ECE -48.4% (0.301→0.155) · 25 pytest</text>
+</svg>

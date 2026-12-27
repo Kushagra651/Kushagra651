@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170">
+<defs>
+<linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.5" stop-color="#f5f3ff"/><stop offset="1" stop-color="#f0f9ff"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6366f1" stroke-opacity="0.06"/></pattern>
+</defs>
+<style>
+.t{font:700 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#0f172a}
+.s{font:11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#475569}
+.h{font:700 11.5px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#6d28d9;letter-spacing:2.5px}
+.g{font:700 10.5px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#0284c7;letter-spacing:2px}
+</style>
+<rect width="1000" height="170" rx="16" fill="url(#bgL)" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect width="1000" height="170" rx="16" fill="url(#gr)"/>
+<text x="26" y="28" class="h">DOMAIN METRICS · MEASURED &amp; REPRODUCIBLE</text>
+<circle cx="965" cy="24" r="4.5" fill="#0284c7"><animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/></circle>
+<text x="950" y="28" text-anchor="end" class="g">VERIFIED</text>
+<rect x="24" y="44" width="226" height="106" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="1.4"/>
+<rect x="42" y="44" width="190" height="3" rx="1.5" fill="#0284c7"/>
+<text x="137" y="86" text-anchor="middle" style="font:800 24px 'JetBrains Mono',Consolas,monospace;fill:#0284c7">0.73 → 0.91</text>
+<text x="137" y="112" text-anchor="middle" class="t">Churn ROC-AUC</text>
+<text x="137" y="133" text-anchor="middle" class="s">Fitin Intern · 10k rows · 5-fold CV</text>
+<rect x="266" y="44" width="226" height="106" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="284" y="44" width="190" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="379" y="86" text-anchor="middle" style="font:800 24px 'JetBrains Mono',Consolas,monospace;fill:#7c3aed">-48.4% ECE</text>
+<text x="379" y="112" text-anchor="middle" class="t">Delayed Calibration</text>
+<text x="379" y="133" text-anchor="middle" class="s">SentinelML · Elec2 15.5k rows</text>
+<rect x="508" y="44" width="226" height="106" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="1.4"/>
+<rect x="526" y="44" width="190" height="3" rx="1.5" fill="#0284c7"/>
+<text x="621" y="86" text-anchor="middle" style="font:800 24px 'JetBrains Mono',Consolas,monospace;fill:#0284c7">+70.8% R@5</text>
+<text x="621" y="112" text-anchor="middle" class="t">Hybrid 10-K RAG</text>
+<text x="621" y="133" text-anchor="middle" class="s">FintelRAG · 97.6% citation ground</text>
+<rect x="750" y="44" width="226" height="106" rx="14" fill="#ffffff" stroke="#fecdd3" stroke-width="1.4"/>
+<rect x="768" y="44" width="190" height="3" rx="1.5" fill="#e11d48"/>
+<text x="863" y="86" text-anchor="middle" style="font:800 24px 'JetBrains Mono',Consolas,monospace;fill:#e11d48">68.0 req/s</text>
+<text x="863" y="112" text-anchor="middle" class="t">LLM Cache Gateway</text>
+<text x="863" y="133" text-anchor="middle" class="s">SemCache · 8.02ms hit p50 · 0% err</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+<defs>
+<linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.5" stop-color="#f5f3ff"/><stop offset="1" stop-color="#f0f9ff"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6366f1" stroke-opacity="0.06"/></pattern>
+<marker id="ahP" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#7c3aed"/></marker>
+<marker id="ahC" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+<marker id="ahR" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#e11d48"/></marker>
+</defs>
+<style>
+.t{font:700 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#0f172a}
+.s{font:11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#475569}
+.h{font:700 11.5px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#6d28d9;letter-spacing:2.5px}
+.m{font:600 12px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#0369a1}
+</style>
+<rect width="1000" height="280" rx="18" fill="url(#bgL)" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect width="1000" height="280" rx="18" fill="url(#gr)"/>
+<text x="28" y="34" class="h">QUEUEZERO · 4-NODE LANGGRAPH TICKET TRIAGE &amp; GUARDRAIL</text>
+<rect x="28" y="42" width="70" height="2.5" rx="1.2" fill="#0284c7"/>
+<rect x="30" y="96" width="155" height="74" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="44" y="96" width="127" height="3" rx="1.5" fill="#0284c7"/>
+<text x="107.5" y="128" text-anchor="middle" class="t">1. triage_agent</text>
+<text x="107.5" y="146" text-anchor="middle" class="s">Category &amp; priority</text>
+<rect x="225" y="96" width="175" height="74" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="239" y="96" width="147" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="312.5" y="128" text-anchor="middle" class="t">2. kb_retriever</text>
+<text x="312.5" y="146" text-anchor="middle" class="s">TF-IDF top-3 articles</text>
+<rect x="440" y="96" width="175" height="74" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="454" y="96" width="147" height="3" rx="1.5" fill="#7c3aed"/>
+<text x="527.5" y="128" text-anchor="middle" class="t">3. drafter_agent</text>
+<text x="527.5" y="146" text-anchor="middle" class="s">Gemini / deterministic</text>
+<rect x="655" y="96" width="165" height="74" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="669" y="96" width="137" height="3" rx="1.5" fill="#0284c7"/>
+<text x="737.5" y="128" text-anchor="middle" class="t">4. guardrail_router</text>
+<text x="737.5" y="146" text-anchor="middle" class="s">conf &gt;= 0.42 + policy</text>
+<rect x="855" y="62" width="120" height="62" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<rect x="869" y="62" width="92" height="3" rx="1.5" fill="#0284c7"/>
+<text x="915" y="88" text-anchor="middle" class="t">auto_respond</text>
+<text x="915" y="106" text-anchor="middle" class="s">[KB-XXX] cited</text>
+<rect x="855" y="148" width="120" height="62" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.4"/>
+<rect x="869" y="148" width="92" height="3" rx="1.5" fill="#e11d48"/>
+<text x="915" y="174" text-anchor="middle" class="t">escalate_human</text>
+<text x="915" y="192" text-anchor="middle" class="s">Security / &gt;$100</text>
+<line x1="185" y1="133" x2="223" y2="133" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ahC)"/>
+<line x1="400" y1="133" x2="438" y2="133" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#ahP)"/>
+<line x1="615" y1="133" x2="653" y2="133" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ahC)"/>
+<line x1="820" y1="118" x2="853" y2="93" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ahC)"/>
+<line x1="820" y1="148" x2="853" y2="179" stroke="#e11d48" stroke-width="1.6" marker-end="url(#ahR)"/>
+<circle r="3" fill="#0284c7"><animate attributeName="cx" values="185;223" dur="1.8s" repeatCount="indefinite"/><animate attributeName="cy" values="133;133" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle r="3" fill="#7c3aed"><animate attributeName="cx" values="400;438" dur="1.8s" repeatCount="indefinite"/><animate attributeName="cy" values="133;133" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<rect x="28" y="232" width="665" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="42" y="250" class="m">20-Ticket Eval (deterministic): 90% routing · 82.4% KB@1 · 100% citation · 10.3ms</text>
+</svg>
