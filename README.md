@@ -10,16 +10,14 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kushagrabhargava651-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kushagrabhargava651)
+[![LinkedIn](https://raw.githubusercontent.com/Kushagra651/Kushagra651/main/assets/badge-linkedin.svg)](https://www.linkedin.com/in/kushagrabhargava651)
 [![Email](https://img.shields.io/badge/Email-kushagrabhargava93%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushagrabhargava93@gmail.com)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-aapnakaamkar-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/aapnakaamkar)
 [![Substack](https://img.shields.io/badge/Substack-Writing-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@kushagrabhargava)
 
 <br/>
 
-![Bengaluru](https://img.shields.io/badge/Bengaluru_India-f8fafc?style=flat-square&labelColor=6d28d9)
-![Education](https://img.shields.io/badge/DSCE_B.E._ISE_2027-8.58_CGPA-0284c7?style=flat-square&labelColor=6d28d9)
-![Open To](https://img.shields.io/badge/Open_to-Internships_%26_Full_Time-16a34a?style=flat-square)
+<img src="https://raw.githubusercontent.com/Kushagra651/Kushagra651/main/assets/status-bar.svg" alt="Bengaluru, India · DSCE B.E. ISE 2027 (8.58 CGPA) · Open to Internships and Full-Time" width="760"/>
 
 </div>
 

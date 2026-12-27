@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="32" viewBox="0 0 760 32">
+  <rect x="4" y="2" width="170" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="89" y="19" text-anchor="middle" style="font:600 11.5px 'Segoe UI',Arial,sans-serif;fill:#334155">Bengaluru, India</text>
+  <rect x="186" y="2" width="290" height="26" rx="6" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="331" y="19" text-anchor="middle" style="font:600 11.5px 'Segoe UI',Arial,sans-serif;fill:#5b21b6">DSCE · B.E. ISE (2023–2027) · 8.58 CGPA</text>
+  <rect x="488" y="2" width="268" height="26" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="622" y="19" text-anchor="middle" style="font:600 11.5px 'Segoe UI',Arial,sans-serif;fill:#166534">Open to Internships &amp; Full-Time</text>
+</svg>
