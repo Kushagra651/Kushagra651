@@ -63,7 +63,7 @@
 <summary><b>Click for guardrails &amp; load-test benchmarks</b></summary>
 
 - **Why:** Dense embeddings assign `>0.90` cosine similarity to `Python 3.11` vs `3.12` or `with Docker` vs `without Docker`. A `<0.1 ms` lexical guard catches numeric, entity, negation, and antonym flips.
-- **Measured:** QQP 1,000-pair FPR cut **14.1% → 8.5%** (`0.88` threshold, `8.02 ms` hit p50); **68.0 req/s** @ concurrency 20 with **0.00% errors** (`10` pytest tests).
+- **Measured:** QQP 1,000-pair FPR cut **14.1% → 8.5%** (`0.88` threshold, `8.02 ms` hit p50); **68.0 req/s** @ concurrency 20 (**200/200 HTTP 200** in local cache/simulation mode, `10` pytest tests).
 
 </details>
 

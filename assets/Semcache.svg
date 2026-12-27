@@ -53,5 +53,5 @@
 <circle r="3" fill="#0284c7"><animate attributeName="cx" values="175;213" dur="1.8s" repeatCount="indefinite"/><animate attributeName="cy" values="151;151" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" repeatCount="indefinite"/></circle>
 <circle r="3" fill="#0284c7"><animate attributeName="cx" values="615;663" dur="1.6s" repeatCount="indefinite"/><animate attributeName="cy" values="119;119" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <rect x="28" y="276" width="600" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
-<text x="42" y="294" class="m">QQP 1k FPR: 14.1% → 8.5% (0.88) · 68.0 req/s @ 20 conc. · 0.00% err · 10 pytest</text>
+<text x="42" y="294" class="m">QQP 1k FPR: 14.1% → 8.5% (0.88) · 68.0 req/s @ 20 conc. · 277.7ms p50 · 10 pytest</text>
 </svg>
