@@ -204,7 +204,7 @@ flowchart LR
 
 ---
 
-### Activity & Stats
+### Contribution Snake
 
 <div align="center">
   <picture>
@@ -212,11 +212,6 @@ flowchart LR
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kushagra651/kushagra651/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/kushagra651/kushagra651/output/github-snake-dark.svg" />
   </picture>
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=kushagra651&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=05010f" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushagra651&layout=compact&theme=tokyonight&hide_border=true&bg_color=05010f" height="165"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=kushagra651&theme=tokyonight&hide_border=true&background=05010f" height="155"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05010f,50:302b63,100:7b2ff7&height=90&section=footer" width="100%"/>
